@@ -1,0 +1,13 @@
+[
+  {"id": 0,
+    "title":"Погода в мск",
+    "description":"Сегодня в Москве +7 градусов тепла ",
+    "img":"https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0#/media/%D0%A4%D0%B0%D0%B9%D0%BB:Moscow_July_2011-16.jpg"
+  },
+
+  {"id": 1,
+    "title":"Событие:СРОЧНО!!!!!",
+    "description":"В Москва-сити мучительной смертью во время оргии умерли эскортницы",
+    "img":"https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0#/media/%D0%A4%D0%B0%D0%B9%D0%BB:Moscow_International_Business_Center-1_%D0%A1rop.jpg"
+  }
+]
